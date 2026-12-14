@@ -94,4 +94,4 @@ as part of paid delivery, or reselling it — requires a separate written licens
 To discuss commercial licensing, open an issue here or reach the maintainer through
 https://github.com/dauvex.
 
-Copyright (c) 2026 Dauvex. All rights not expressly granted are reserved.
+Required Notice: Copyright (c) 2026 Dauvex. All rights not expressly granted are reserved.
