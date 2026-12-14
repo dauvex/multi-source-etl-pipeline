@@ -84,6 +84,14 @@ run ok  warehouse=build/warehouse.db  log=runs/run-20261213T133019-412.json
   in tests (no credentials in CI). SQLite is the tested path.
 - Sample data is synthetic; column names resemble a storefront catalogue, values are fake.
 
-## Before publishing
+## License
 
-Add a `LICENSE` of your choice and replace the placeholder repo URL in this file.
+Source-available under the [PolyForm Noncommercial License 1.0.0](LICENSE.md).
+You may read, run, study and modify this code for any noncommercial purpose.
+
+**Commercial use** — deploying it inside a company's production system, shipping it
+as part of paid delivery, or reselling it — requires a separate written license.
+To discuss commercial licensing, open an issue here or reach the maintainer through
+https://github.com/dauvex.
+
+Copyright (c) 2026 Dauvex. All rights not expressly granted are reserved.
