@@ -1,0 +1,5 @@
+# Reference run: no third-party dependencies (Python 3.11+).
+# Optional adapters:
+# psycopg[binary]>=3.1      # Postgres target
+# google-cloud-bigquery>=3.0  # BigQuery target
+# apache-airflow>=2.8       # only if you schedule dags/etl_daily.py

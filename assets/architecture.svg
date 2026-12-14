@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="190" viewBox="0 0 1050 190" role="img" aria-label="Data flow diagram">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect width="1050" height="190" fill="#f8fafc"/>
+  <text x="30" y="24" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#334155">Data flow</text>
+  <line x1="170" y1="68" x2="194" y2="98" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="170" y1="138" x2="194" y2="98" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="340" y1="98" x2="374" y2="98" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="520" y1="98" x2="554" y2="98" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="700" y1="98" x2="724" y2="98" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="870" y1="98" x2="884" y2="98" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="30" y="40" width="140" height="56" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="100.0" y="64" text-anchor="middle" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#0f172a">CSV export</text>
+  <rect x="30" y="110" width="140" height="56" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="100.0" y="134" text-anchor="middle" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#0f172a">JSONL feed</text>
+  <rect x="200" y="70" width="140" height="56" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="270.0" y="94" text-anchor="middle" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#0f172a">land</text><text x="270.0" y="111" text-anchor="middle" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#0f172a">raw_products</text>
+  <rect x="380" y="70" width="140" height="56" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="450.0" y="94" text-anchor="middle" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#0f172a">staging</text><text x="450.0" y="111" text-anchor="middle" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#0f172a">stg_products</text>
+  <rect x="560" y="70" width="140" height="56" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="630.0" y="94" text-anchor="middle" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#0f172a">models</text><text x="630.0" y="111" text-anchor="middle" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#0f172a">dim · fct</text>
+  <rect x="730" y="70" width="140" height="56" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="800.0" y="94" text-anchor="middle" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#0f172a">gate</text><text x="800.0" y="111" text-anchor="middle" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#0f172a">6 checks</text>
+  <rect x="890" y="70" width="140" height="56" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="960.0" y="94" text-anchor="middle" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#0f172a">publish</text><text x="960.0" y="111" text-anchor="middle" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#0f172a">or rollback</text>
+</svg>

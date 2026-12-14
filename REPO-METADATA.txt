@@ -1,0 +1,5 @@
+GitHub description (<=120 chars):
+Batch ETL: CSV + JSONL to a tested star schema, with a quality gate that blocks bad publishes.
+
+Topics (comma separated):
+etl data-engineering python sql data-quality airflow bigquery postgres pipeline
