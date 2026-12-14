@@ -1,0 +1,29 @@
+{
+  "warehouse": "build/warehouse.db",
+  "sample_dir": "data/sample",
+  "run_log_dir": "runs",
+  "sources": [
+    {
+      "name": "storefront_csv",
+      "path": "products_export.csv",
+      "format": "csv",
+      "key_columns": ["sku"],
+      "required": true
+    },
+    {
+      "name": "partner_feed",
+      "path": "price_feed.jsonl",
+      "format": "jsonl",
+      "key_columns": ["sku", "id"],
+      "required": false
+    }
+  ],
+  "thresholds": {
+    "price_min": 0,
+    "price_max": 100000,
+    "max_null_ratio": 0,
+    "min_rows": 1,
+    "volume_drift_ratio": 0.6,
+    "allowed_currencies": ["USD", "EUR", "GBP", "CNY", "JPY"]
+  }
+}

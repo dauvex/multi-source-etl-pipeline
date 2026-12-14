@@ -23,21 +23,28 @@ def ensure_raw(conn: sqlite3.Connection) -> None:
     conn.executescript(RAW_DDL)
 
 
-def natural_key(record: dict) -> str | None:
-    for key in KEY_CANDIDATES:
+def natural_key(record: dict, candidates: tuple[str, ...] = KEY_CANDIDATES) -> str | None:
+    """First non-empty candidate column, normalised so re-deliveries collide."""
+    for key in candidates:
         value = record.get(key)
         if value not in (None, ""):
             return str(value).strip().upper()
     return None
 
 
-def land(conn: sqlite3.Connection, records: list[dict], source: str, ingest_date: str) -> tuple[int, int]:
-    """Return (inserted, skipped). Skipped = already present for that day+source+key."""
+def land(
+    conn: sqlite3.Connection,
+    records: list[dict],
+    source: str,
+    ingest_date: str,
+    key_columns: tuple[str, ...] = KEY_CANDIDATES,
+) -> tuple[int, int]:
+    """Return (inserted, skipped). Skipped = already present or no usable key."""
     ensure_raw(conn)
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
     inserted = skipped = 0
     for record in records:
-        key = natural_key(record)
+        key = natural_key(record, key_columns)
         if key is None:
             skipped += 1
             continue
